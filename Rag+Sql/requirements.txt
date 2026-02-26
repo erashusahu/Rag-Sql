@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-dotenv
+asyncpg
+pgvector
+openai
+langchain
+numpy
+pandas
+asyncio
+psycopg2-binary
+python-jose[cryptography]
+passlib[bcrypt]
+cachetools
